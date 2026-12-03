@@ -1309,6 +1309,8 @@ drogon::Task<dto::BaseApiResponse> RaffleService::getDrawDetails(const std::stri
     raffleJson["name"] = raffle.getValueOfName();
     raffleJson["slug"] = raffle.getValueOfSlug();
     raffleJson["status"] = raffle.getValueOfStatus();
+    raffleJson["winningOption"] = raffle.getValueOfWinningOptionName();
+    raffleJson["winningOptionValue"] = raffle.getValueOfWinningOptionValue();
 
     // Parse JSON options string back into a Json::Value array
     Json::Value optionsArray(Json::arrayValue);
